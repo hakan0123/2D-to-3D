@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Üretilen çıktılar
+outputs/
+Sonuç.pdf
+Sonuç_yeni.pdf
+*.obj
+
+# Yerel yükleme notu (isteğe bağlı)
+GITHUB_YUKLEME_PLANI.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
